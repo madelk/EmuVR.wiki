@@ -47,8 +47,8 @@
 
 # Customizing game labels, posters, etc
 
-Please see [this document](custom.md).
+Please see [this document](custom).
 
 # Troubleshooting
 
-Please see [this document](troubleshooting_known-issues.md).
+Please see [this document](troubleshooting_known-issues).
